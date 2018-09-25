@@ -1,12 +1,5 @@
 # Welcome to the ClanArena wiki!
 
-## Random thoughts
-
-* Adventure mode during battle - shane
-* Spectator mode on death - shane
-* ProtocolLib to detect and cancel death packet - shane
-* We should use travis - shane
-
 ## Useful pages
 
 * [Travis and Jitpack Guide](https://gist.github.com/Lazersmoke/cb8445b7bd7b113b0244fe0fae1ea7ab)
